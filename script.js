@@ -1,4 +1,3 @@
-```javascript
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
@@ -38,4 +37,3 @@ if (menuToggle && navLinks) {
     });
 
 }
-```
